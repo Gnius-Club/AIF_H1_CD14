@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 14: Caracal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 14:Caracal</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Analizar críticamente los impactos ecológicos de los sistemas IA y proponer formas de usarlos de manera más consciente y sustentable.</li>
+                                        <li>Diseñar y elegir IA con bajo impacto ambiental.</li>
+                                        <li>Debatir sobre justicia ambiental y el impacto de la IA en diferentes regiones.</li>
+                                        <li>Evaluar proyectos de IA al servicio de la sostenibilidad.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Decisión de inversión en una de tres startups de IA, justificada por su impacto, viabilidad y justicia ambiental.</li>
+                                        <li>"Tweet de Aprendizaje" individual resumiendo un nuevo criterio para evaluar la tecnología más allá de su potencia.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Cuadernos u hojas para escribir.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el concepto de "IA para el bien" de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Duelo Relámpago.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Vamos a empezar con un duelo rápido. Uno de ustedes lanza una pregunta a un compañero sobre la ‘Guía de Uso Consciente de IA’ que diseñamos. La pregunta debe enfocarse en la parte de soluciones. Si responde bien, toma el turno de preguntar. <br><br>Pregunta guía: ¿Cuál fue una de las ideas que propusieron para usar la IA a favor del planeta, no en su contra?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Excelentes ideas. La misión pasada fue sobre educar y proponer. Hoy, vamos a dar el siguiente paso: invertir. Pero antes de decidir dónde poner los recursos, debemos analizar una pregunta incómoda: ¿Quién paga el costo ecológico de la IA? ¿Y quiénes se benefician de sus soluciones? Bienvenidos al debate sobre justicia ambiental.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Caracal.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Conéctense. La clave es: Misión Caracal. 🌍 Ada los va a confrontar con el concepto de justicia ambiental: cómo el costo y el beneficio de la tecnología no se distribuyen por igual en el mundo. Su objetivo es analizar este desequilibrio. Estaré pendiente por si surge alguna duda técnica.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Timer 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de inversión estratégica para que los estudiantes evalúen y seleccionen proyectos de IA con impacto social y ambiental.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Fondo de Inversión de Impacto.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Es hora de tomar el rol de inversionistas de impacto. Ustedes son el comité de un fondo de capital de riesgo llamado ‘Planet Tech’. Tienen 10 millones de dólares para invertir en UNA de tres startups que usan IA para resolver problemas ambientales. <br><br>Su trabajo no es solo elegir la idea ‘más bonita’. Deben analizar su viabilidad, su impacto real y su costo energético. Su reto: decidir qué proyecto merece la inversión y puede generar el mayor cambio positivo. 📈”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Due Diligence de las Startups.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, tienen 5 minutos para hacer un due diligence rápido de estos tres proyectos: 
+                                <ol>
+                                    <li>‘Aqua-AI’: Una IA que usa modelos pesados y de alto consumo energético para predecir sequías con un 95% de precisión en zonas agrícolas de alta tecnología (como California).</li>
+                                    <li>‘Bosque-Bot’: Una IA ligera, de bajo consumo, que usa drones y análisis de imágenes para detectar focos de deforestación ilegal en tiempo real en el Amazonas, alertando a las comunidades locales.</li>
+                                    <li>‘Recicla-Red’: Una app que usa IA para identificar el tipo de plástico a través de la cámara del celular, pero que depende de que los usuarios tengan smartphones de gama alta y buena conexión a internet.</li>
+                                </ol> 
+                                 Analicen el trade-off de cada una: ¿impacto masivo pero alto costo? ¿Impacto local pero más justo y sostenible? ¿Buena idea pero con una gran brecha de acceso?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Pitch de Inversión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Ahora, cada ‘Fondo de Inversión’ anunciará su decisión. Un vocero por equipo se levantará y dirá: ‘Decidimos invertir en [nombre de la startup] porque, aunque reconocemos [un riesgo o desventaja], creemos que su potencial de [impacto/justicia/sostenibilidad] es mayor debido a...’. Convenzan a la sala de que su inversión es la más estratégica para el futuro del planeta.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Sintetizar el aprendizaje en un principio de acción para la innovación tecnológica.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Ticket de Salida: Tweet de Aprendizaje.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para cerrar, un takeaway. Un tweet que capture su nuevo criterio para evaluar la tecnología. <br>📣 Ejemplo del maestro: La mejor tecnología no es la más potente, sino la más justa. Una solución que no es accesible para quienes más la necesitan, no es una solución, es un privilegio. #InnovaciónConJusticia <br>Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Compartan su takeaway con un compañero. Este debate sobre dónde invertir los recursos y la inteligencia (artificial y humana) es el que definirá nuestro futuro.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 11. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Hoy no solo analizaron problemas, financiaron soluciones. Entendieron que la innovación debe ser juzgada no solo por su poder, sino por su propósito y su alcance. Esa es una visión de liderazgo. Misión completada. ✅”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
